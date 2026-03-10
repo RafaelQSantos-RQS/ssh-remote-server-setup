@@ -1,5 +1,7 @@
 # SSH Remote Server Setup
 
+> Desafio: [SSH Remote Server Setup - roadmap.sh](https://roadmap.sh/projects/ssh-remote-server-setup)
+
 Projeto para provisionamento e configuração de servidor SSH local usando Vagrant e Ansible.
 
 ## Descrição
