@@ -67,13 +67,13 @@
         group: vagrant
 
     - name: Adicionar primeira chave SSH pública
-      ansible.builtin.authorized_key:
+      ansible.posix.authorized_key:
         user: vagrant
         key: "{{ lookup('file', 'keys/key1.pub') }}"
         state: present
 
     - name: Adicionar segunda chave SSH pública
-      ansible.builtin.authorized_key:
+      ansible.posix.authorized_key:
         user: vagrant
         key: "{{ lookup('file', 'keys/key2.pub') }}"
         state: present
